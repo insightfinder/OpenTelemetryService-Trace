@@ -216,6 +216,7 @@ public class TraceDataMapper {
         .spanID(rawSpanData.getString("spanID"))
         .traceID(rawSpanData.getString("traceID"))
         .operationName(rawSpanData.getString("operationName"))
+        .processID(rawSpanData.getString("processID"))
         .startTime(fromMicroSecondToMillis(rawSpanData.getLong("startTime")))
         .duration(fromMicroSecondToMillis(rawSpanData.getLong("duration")))
         .attributes(attributes);
