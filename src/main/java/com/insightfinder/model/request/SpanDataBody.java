@@ -32,6 +32,9 @@ public class SpanDataBody {
 
   @JSONField(name = "parentSpanId")
   private final String parentSpanId;
+  // Jaeger style: the key of the span's process in the trace's "processes"
+  @JSONField(name = "processID")
+  private final String processID;
 
   @JSONField(name = "error")
   private final boolean error;
